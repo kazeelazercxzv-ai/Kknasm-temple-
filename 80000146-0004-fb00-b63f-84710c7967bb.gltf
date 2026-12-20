@@ -1,0 +1,173 @@
+{
+  "extras": [
+    {
+      "Subject": "Generator",
+      "Text": "DEM Net Elevation API",
+      "Url": "https://elevationapi.com",
+      "Acknowledgement": "DEM Net Elevation API (elevationapi.com), under MIT license, free for less than 100K$ gross revenue companies."
+    },
+    {
+      "Subject": "Digital Elevation Model",
+      "Text": "SRTM_GL1 OpenTopography",
+      "Url": "https://opentopography.org/",
+      "Acknowledgement": "http://www2.jpl.nasa.gov/srtm/srtmBibliography.html, https://doi.org/10.5069/G9445JDF"
+    },
+    {
+      "Subject": "Imagery",
+      "Text": "© MapxBox - OpenStreetMap contributors",
+      "Url": "https://www.mapbox.com"
+    }
+  ],
+  "asset": {
+    "copyright": "DEM Net Elevation API https://elevationapi.com",
+    "generator": "DEM Net Elevation API with SharpGLTF",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 250173,
+      "max": [
+        9680838,
+        8748,
+        -3240781.25
+      ],
+      "min": [
+        9661480,
+        4819,
+        -3254718.5
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 250173,
+      "max": [
+        0.974932074546814,
+        1,
+        0.9778618216514587
+      ],
+      "min": [
+        -0.9563227891921997,
+        0.14813712239265442,
+        -0.9866295456886292
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5125,
+      "count": 1494888,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 250173,
+      "max": [
+        1,
+        1
+      ],
+      "min": [
+        0,
+        0
+      ],
+      "type": "VEC2"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 3002076,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 3002076,
+      "byteOffset": 3002076,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 5979552,
+      "byteOffset": 6004152,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 2001384,
+      "byteOffset": 11983704,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "80000146-0004-fb00-b63f-84710c7967bb_data.bin",
+      "byteLength": 13985088
+    }
+  ],
+  "images": [
+    {
+      "uri": "everest-2.jpg"
+    },
+    {
+      "uri": "80000146-0004-fb00-b63f-84710c7967bb_img1.png"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Default",
+      "doubleSided": true,
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TerrainMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 3
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "TerrainNode",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "TerrainScene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    }
+  ]
+}
